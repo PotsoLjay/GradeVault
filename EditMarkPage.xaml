@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CMPG212App.EditMarkPage"
+             BackgroundColor="DarkGray">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Edit Mark" FontSize="24" HorizontalOptions="Center" TextColor="Black"/>
+
+        <Entry x:Name="subjectEntry" Placeholder="Subject name" TextColor="Black" BackgroundColor="Transparent" />
+
+        <Entry x:Name="markEntry" Placeholder="Mark (0-100)" Keyboard="Numeric" TextColor="Black" BackgroundColor="Transparent" />
+
+        <DatePicker x:Name="datePicker" TextColor="Black" />
+
+        <Button Text="Update Mark" Clicked="OnUpdateClicked" BackgroundColor="Blue" TextColor="White" />
+        <Button Text="Delete Mark" Clicked="OnDeleteClicked" BackgroundColor="Red" TextColor="White" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
+
+

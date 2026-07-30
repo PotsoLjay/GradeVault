@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CMPG212App.RegisterPage"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <Grid Padding="30" RowSpacing="15">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Label Text="Register"
+                   Grid.Row="0"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White" />
+
+            <Label Text="Full Name"
+                   Grid.Row="1"
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Start" />
+
+            <Entry x:Name="nameEntry"
+                   Grid.Row="2"
+                   Placeholder="Enter your full name"
+                   TextColor="White"
+                   BackgroundColor="#2E2E2E"
+                   HeightRequest="50"
+                   HorizontalOptions="FillAndExpand"
+                   Margin="0,5" />
+
+            <Label Text="Email Address"
+                   Grid.Row="3"
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Start" />
+
+            <Entry x:Name="emailEntry"
+                   Grid.Row="4"
+                   Placeholder="Enter a valid email address"
+                   TextColor="White"
+                   BackgroundColor="#2E2E2E"
+                   HeightRequest="50"
+                   HorizontalOptions="FillAndExpand"
+                   Margin="0,5" />
+
+            <Label Text="Password"
+                   Grid.Row="5"
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Start" />
+
+            <Entry x:Name="passwordEntry"
+                   Grid.Row="6"
+                   Placeholder="Create a password"
+                   IsPassword="True"
+                   TextColor="White"
+                   BackgroundColor="#2E2E2E"
+                   HeightRequest="50"
+                   HorizontalOptions="FillAndExpand"
+                   Margin="0,5" />
+
+            <Button Text="Register"
+                    Grid.Row="7"
+                    Clicked="OnRegisterClicked"
+                    TextColor="White"
+                    BackgroundColor="OrangeRed"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    HorizontalOptions="FillAndExpand"
+                    Margin="0,10" />
+
+        </Grid>
+    </ScrollView>
+
+</ContentPage>

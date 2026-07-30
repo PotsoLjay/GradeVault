@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CMPG212App.AddMarkPage"
+             BackgroundColor="DarkGray">
+             
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="Add Subject Mark" FontSize="24" HorizontalOptions="Center" TextColor="Black"/>
+
+        <Entry x:Name="subjectEntry" Placeholder="Subject name" />
+        <Entry x:Name="markEntry" Placeholder="Mark (0-100)" Keyboard="Numeric" />
+        <DatePicker x:Name="datePicker" />
+
+        <Button Text="Save Mark" Clicked="OnSaveClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>

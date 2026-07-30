@@ -1,0 +1,46 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CMPG212App"
+             x:Class="CMPG212App.App">
+    <Application.Resources>
+        <!-- App Color Palette -->
+        <Color x:Key="BackgroundColor">#000000</Color>
+        <!-- Pure Black -->
+        <Color x:Key="PrimaryColor">#FF8C00</Color>
+        <!-- DarkOrange -->
+        <Color x:Key="TextColor">#FFFFFF</Color>
+        <!-- White -->
+        <Color x:Key="EntryBackground">#FFFFFF</Color>
+        <!-- Entry boxes = White -->
+        <Color x:Key="EntryTextColor">#000000</Color>
+        <!-- Entry text = Black -->
+
+        <!-- Page background -->
+        <Style TargetType="ContentPage">
+            <Setter Property="BackgroundColor" Value="{StaticResource BackgroundColor}" />
+        </Style>
+
+        <!-- Text labels -->
+        <Style TargetType="Label">
+            <Setter Property="TextColor" Value="{StaticResource TextColor}" />
+        </Style>
+
+        <!-- Buttons -->
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}" />
+            <Setter Property="TextColor" Value="{StaticResource TextColor}" />
+            <Setter Property="CornerRadius" Value="10" />
+        </Style>
+
+        <!-- Entry (input fields) -->
+        <Style TargetType="Entry">
+            <Setter Property="BackgroundColor" Value="{StaticResource EntryBackground}" />
+            <Setter Property="TextColor" Value="{StaticResource EntryTextColor}" />
+            <Setter Property="PlaceholderColor" Value="Gray" />
+        </Style>
+    </Application.Resources>
+
+
+
+</Application>

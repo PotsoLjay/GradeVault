@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CMPG212App.WelcomePage"
+             BackgroundColor="Black">
+    <VerticalStackLayout Padding="30" Spacing="25" VerticalOptions="Center">
+        <Image Source="studying.png"
+               HeightRequest="150"
+               HorizontalOptions="Center" />
+        <Label Text="Welcome to GradeVault"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="White" />
+        <Label Text="Secure. Simple. Smarter Marks Tracking."
+               FontSize="16"
+               HorizontalOptions="Center"
+               TextColor="Gray" />
+
+        <Button Text="Login" Clicked="OnLoginClicked" TextColor="White" HeightRequest="40" WidthRequest="150" />
+        <Button Text="Register" Clicked="OnRegisterClicked" TextColor="White" HeightRequest="40" WidthRequest="150" />
+    </VerticalStackLayout>
+</ContentPage>

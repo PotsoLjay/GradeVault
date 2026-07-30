@@ -1,0 +1,90 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CMPG212App.MainPage"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <Grid Padding="30" RowSpacing="15">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Label Text="Login"
+                   Grid.Row="0"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White" />
+
+            <Label Text="Email Address"
+                   Grid.Row="1"
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Start" />
+
+            <Entry x:Name="emailEntry"
+                   Grid.Row="2"
+                   Placeholder="Enter your email address"
+                   TextColor="White"
+                   BackgroundColor="#2E2E2E"
+                   HeightRequest="50"
+                   HorizontalOptions="FillAndExpand"
+                   Margin="0,5" />
+
+            <Label Text="Password"
+                   Grid.Row="3"
+                   FontSize="18"
+                   TextColor="White"
+                   HorizontalOptions="Start" />
+
+            <Entry x:Name="passwordEntry"
+                   Grid.Row="4"
+                   Placeholder="Enter your password"
+                   IsPassword="True"
+                   TextColor="White"
+                   BackgroundColor="#2E2E2E"
+                   HeightRequest="50"
+                   HorizontalOptions="FillAndExpand"
+                   Margin="0,5" />
+
+            <Button Text="Login"
+                    Grid.Row="5"
+                    Clicked="OnLoginClicked"
+                    TextColor="White"
+                    BackgroundColor="OrangeRed"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    HorizontalOptions="FillAndExpand"
+                    Margin="0,10" />
+
+            <Button Text="Go to Register"
+                    Grid.Row="6"
+                    Clicked="OnRegisterPage"
+                    TextColor="White"
+                    BackgroundColor="OrangeRed"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    HorizontalOptions="FillAndExpand"
+                    Margin="0,10" />
+
+            <Button Text="Forgot Password?"
+                    Grid.Row="7"
+                    Clicked="OnForgotPasswordClicked"
+                    TextColor="White"
+                    BackgroundColor="OrangeRed"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    HorizontalOptions="FillAndExpand"
+                    Margin="0,10" />
+
+        </Grid>
+    </ScrollView>
+</ContentPage>
